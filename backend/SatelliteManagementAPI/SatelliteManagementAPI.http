@@ -1,0 +1,6 @@
+@SatelliteManagementAPI_HostAddress = http://localhost:5268
+
+GET {{SatelliteManagementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
